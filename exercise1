@@ -1,0 +1,13 @@
+#9-D gabriel G
+#5 sep 2025
+#exercise
+age= 14
+name= "Gabriel"
+last_names= " Guevara Padilla"
+counter = 0
+counter1 = 0+1
+print("The new value for the counter is:", counter)
+greeting= "hi "
+name2="my name is Gabriel"
+message=greeting+name2
+print(message)
